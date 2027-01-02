@@ -103,7 +103,7 @@ RUN set -ex; \
     pecl install apcu-5.2.0; \
     pecl install memcached-3.4.0; \
     pecl install redis-6.4.0 --configureoptions 'enable-redis-zstd="yes" enable-redis-lz4="yes"'; \
-    pecl install imagick-3.8.1; \
+    pecl install imagick-3.8.2; \
     \
     docker-php-ext-enable \
         apcu \
